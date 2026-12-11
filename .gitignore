@@ -1,0 +1,4 @@
+content/*/export*/*.pdf
+content/*/preview/
+content/*/story_preview/
+.DS_Store

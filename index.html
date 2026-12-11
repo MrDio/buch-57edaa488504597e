@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="de"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>JADION – Webbuch</title>
+<link rel="stylesheet" href="assets/style.css">
+</head><body>
+<header>
+ <h1>
+  <span class="brand"><svg viewBox="0 0 17 17" width="34" height="34" aria-hidden="true"><rect width="17" height="17" rx="4.5" fill="#F5C12E" stroke="#2A2F5A" stroke-width=".8"/><path d="M5.6 4.5h6.4v6.2c0 3-1.8 4.8-4.6 4.8-1.3 0-2.4-.4-3.2-1" fill="none" stroke="#2A2F5A" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12.8" cy="3.6" r="1.6" fill="#E63B2E" stroke="#2A2F5A" stroke-width=".6"/></svg><b>JADION</b></span>
+  <span id="bookTitle"></span>
+ </h1>
+ <div class="right">
+  <nav id="langs" class="langs" aria-label="Language"></nav>
+  <div class="dl" id="dl"></div>
+ </div>
+</header>
+<main>
+ <div class="bar">
+  <button id="prev"></button>
+  <span id="pn"></span>
+  <button id="next"></button>
+  <button id="stop"></button>
+  <label><input type="checkbox" id="showhs"> <span id="showhsLabel"></span></label>
+ </div>
+ <div id="stage"><img id="pg" alt=""></div>
+ <div id="cap"></div>
+ <div class="hint" id="hint"></div>
+ <details><summary id="notesTitle"></summary><div id="notes"></div></details>
+</main>
+<audio id="au"></audio>
+<script src="books/index.js"></script>
+<script src="assets/app.js"></script>
+</body></html>

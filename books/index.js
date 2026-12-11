@@ -1,0 +1,1 @@
+window.__bookIndex={"default": "de", "languages": [{"code": "de", "label": "Deutsch", "flag": "🇩🇪", "order": 1, "title": "Drei Türen und ein kleines Auto"}, {"code": "pt", "label": "Português", "flag": "🇵🇹", "order": 2, "title": "Três Portas e um Carrinho"}]};
